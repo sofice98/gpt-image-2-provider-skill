@@ -1,0 +1,4 @@
+interface:
+  display_name: "GPT Image 2 图片生成"
+  short_description: "多上游自动故障转移的 GPT Image 2 文生图与图生图"
+  default_prompt: "使用 $gpt-image-2-generator 按我的提示词生成或编辑图片。"

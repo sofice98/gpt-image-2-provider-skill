@@ -1,0 +1,5 @@
+# 2K/4K 上游服务商。每个非注释行代表一个供应商，按从上到下的优先级依次调用。
+# 格式：基础API地址|API Key|模型名称
+# API 地址不要包含 /images/generations 或 /images/edits，脚本会自动拼接。
+# 带注释示例（复制为新行、删除开头的 #，并替换占位符）：
+# https://api.openai.com/v1|sk-your-api-key|gpt-image-2
